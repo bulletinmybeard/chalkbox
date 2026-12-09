@@ -22,8 +22,8 @@ from .table import Table
 from .tree import Tree
 
 __all__ = [
-    "Align",
     "Alert",
+    "Align",
     "Bar",
     "CodeBlock",
     "ColumnLayout",

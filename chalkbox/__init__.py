@@ -42,8 +42,8 @@ from .logging.bridge import (
 )
 
 __all__ = [
-    "Align",
     "Alert",
+    "Align",
     "Bar",
     "CodeBlock",
     "ColumnLayout",
