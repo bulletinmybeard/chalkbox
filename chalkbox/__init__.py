@@ -4,9 +4,9 @@ try:
     try:
         __version__ = version("chalkbox")
     except PackageNotFoundError:
-        __version__ = "2.4.0"
+        __version__ = "2.5.0"
 except ImportError:
-    __version__ = "2.4.0"
+    __version__ = "2.5.0"
 
 from .components.alert import Alert
 from .components.align import Align
@@ -42,8 +42,8 @@ from .logging.bridge import (
 )
 
 __all__ = [
-    "Align",
     "Alert",
+    "Align",
     "Bar",
     "CodeBlock",
     "ColumnLayout",

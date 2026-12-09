@@ -50,7 +50,7 @@ class Table:
                 # Strip whitespace
                 v = v.strip()
                 # U+FE0E (text) and U+FE0F (emoji) variation selectors
-                v = v.replace("\uFE0E", "").replace("\uFE0F", "")
+                v = v.replace("\ufe0e", "").replace("\ufe0f", "")
                 cleaned_values.append(v)
             else:
                 cleaned_values.append(v)

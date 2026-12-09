@@ -60,7 +60,7 @@ class Align:
 
         if self.vertical and self.vertical not in ("top", "middle", "bottom"):
             self.console.log(
-                f"[yellow]Warning:[/yellow] Invalid vertical '{self.vertical}', " f"using None"
+                f"[yellow]Warning:[/yellow] Invalid vertical '{self.vertical}', using None"
             )
             self.vertical = None
 

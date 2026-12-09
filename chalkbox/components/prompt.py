@@ -195,11 +195,9 @@ class NumberInput:
         """Validate numeric input against constraints."""
         if self.min_value is not None and value < self.min_value:
             return False
-        if self.max_value is not None and value > self.max_value:
-            return False
-        return True
+        return not (self.max_value is not None and value > self.max_value)
 
-    def ask(self) -> None | int | float:
+    def ask(self) -> int | float | None:
         """Display prompt and get numeric input."""
         try:
             # Apply theme to prompt text
