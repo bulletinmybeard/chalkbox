@@ -5,6 +5,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.5.0] - 2026-12-09
+
+### Changed
+
+- **Dependencies**: Raised the minimum versions of runtime and development dependencies to their latest releases.
+  - `rich` 14.2.0 → 15.0.0
+  - `pydantic` 2.12.4 → 2.14.4
+  - `pytest` 7.4.0 → 9.2.0
+  - `mypy` 1.7.0 → 2.4.1
+  - `ruff` 0.1.9 → 0.17.6
+  - `pytest-cov` 4.1.0 → 7.1.0
+  - `bandit` 1.8.6 → 1.9.4
+  - `pre-commit` 4.3.0 → 4.7.0
+  - `psutil` 7.1.3 → 7.2.2
+  - `types-toml` 0.10.8 → 0.10.8.20260518
+  - `mdformat-gfm` 0.4.1 → 1.0.0
+
 ## [2.4.0] - 2026-07-01
 
 ### Fixed
